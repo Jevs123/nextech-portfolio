@@ -1,5 +1,5 @@
 # NexTech IT Group Portfolio
-https://relaxed-silver-anteater-42.hostingersite.com
+[https://relaxed-silver-anteater-42.hostingersite.com](https://wordpress-nextech-portfolio.up.railway.app/)
 
 **Turning Ideas Into Digital Solutions.**
 
